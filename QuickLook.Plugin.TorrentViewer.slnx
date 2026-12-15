@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="QuickLook.Common/QuickLook.Common.csproj" />
+  <Project Path="QuickLook.Plugin.TorrentViewer/QuickLook.Plugin.TorrentViewer.csproj" />
+</Solution>
